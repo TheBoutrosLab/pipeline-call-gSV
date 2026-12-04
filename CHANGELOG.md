@@ -4,6 +4,10 @@ All notable changes to the call-gSV pipeline.
 
 ## [Unreleased]
 
+### Changed
+
+- Trigger Nextflow configuration tests with `pull_request` instead of `pull_request_target`
+
 ## [6.1.0] - 2026-11-20
 
 ### Changed
