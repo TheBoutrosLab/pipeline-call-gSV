@@ -4,6 +4,8 @@ All notable changes to the call-gSV pipeline.
 
 ## [Unreleased]
 
+## [6.1.1] - 2026-12-04
+
 ### Changed
 
 - Trigger Nextflow configuration tests with `pull_request` instead of `pull_request_target`
@@ -310,4 +312,5 @@ All notable changes to the call-gSV pipeline.
 [5.9.0]: https://github.com/TheBoutrosLab/pipeline-call-gSV/compare/v5.8.0...v5.9.0
 [6.0.0]: https://github.com/TheBoutrosLab/pipeline-call-gSV/compare/v5.11.2...v6.0.0
 [6.1.0]: https://github.com/TheBoutrosLab/pipeline-call-gSV/compare/v6.0.0...v6.1.0
-[unreleased]: https://github.com/TheBoutrosLab/pipeline-call-gSV/compare/v6.1.0...HEAD
+[6.1.1]: https://github.com/TheBoutrosLab/pipeline-call-gSV/compare/v6.1.0...v6.1.1
+[unreleased]: https://github.com/TheBoutrosLab/pipeline-call-gSV/compare/v6.1.1...HEAD
