@@ -4,6 +4,10 @@ All notable changes to the call-gSV pipeline.
 
 ## [Unreleased]
 
+### Changed
+
+- Update release action to use GitHub App
+
 ## [6.1.1] - 2026-12-04
 
 ### Changed
